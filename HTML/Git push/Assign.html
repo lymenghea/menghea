@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Student Management - CRUD</title>
+    <link rel="stylesheet" href="Ass.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>Student Management</h1>
+
+        <input type="number" id="studentId" placeholder="Student ID">
+        <input type="text" id="studentName" placeholder="Student Name">
+        <input type="number" id="studentAge" placeholder="Student Age" min="1">
+        <select id="studentGender">
+            <option value="">Select Gender</option>
+            <option value="Male">Male</option>
+            <option value="Female">Female</option>
+        </select>
+        <p class="error" id="error"></p>
+        <p class="message" id="message"></p>
+
+        <button class="btn" id="saveBtn">Add Student</button>
+        <button class="btn btn-cancel" id="cancelBtn">Cancel</button>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Name</th>
+                    <th>Age</th>
+                    <th>Gender</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody id="studentTable"></tbody>
+        </table>
+    </div>
+
+    <script src="Ass.js"></script>
+</body>
+
+</html>
